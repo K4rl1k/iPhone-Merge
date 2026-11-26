@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Сборка PyInstaller
+build/
+dist/
+
+# Пробные копии и журналы
+copy-probe/
+resume-logs/
+*.log
